@@ -17,13 +17,16 @@
             margin: 0;
             position: relative;
             overflow: hidden;
+            padding: 20px 0; /* Añadido para dar espacio arriba y abajo */
         }
         h1 {
             margin-bottom: 20px;
+            text-align: center; /* Centrado para móviles */
         }
         #game-board {
             display: grid;
-            grid-template-columns: repeat(6, 120px);
+            /* --- CAMBIO A 4 COLUMNAS --- */
+            grid-template-columns: repeat(4, 120px);
             grid-gap: 15px;
             perspective: 1000px;
         }
